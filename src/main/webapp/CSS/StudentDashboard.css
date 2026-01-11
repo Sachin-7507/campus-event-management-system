@@ -1,0 +1,126 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+    overflow: hidden; /* prevent full page scroll */
+}
+
+/* MAIN CONTENT WRAPPER */
+.flex-grow-1 {
+    overflow: hidden;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+    width: 220px;
+    background-color: #1f2937;
+    color: #fff;
+    min-height: 100vh;
+    padding-top: 1rem;
+}
+
+.sidebar .nav-link {
+    color: #cfd2dc;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+    transition: all 0.3s ease;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: #2563eb;
+    color: #fff;
+}
+
+/* ================= HEADER ================= */
+.header {
+    height: 60px;
+    background-color: #f8f9fa;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #dee2e6;
+    display: flex;
+    align-items: center;
+}
+
+/* ================= DASHBOARD CARDS ================= */
+.dashboard-card {
+    border-radius: 12px;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    height: 45px;
+    line-height: 45px;
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+    font-size: 13px;
+    color: #666;
+    text-align: center;
+}
+
+/* ================= TABLE ================= */
+.table-wrapper {
+    max-height: 450px;      /* scroll height */
+    overflow-y: auto;
+    overflow-x: hidden;
+    margin-top: 15px;
+}
+
+.fixed-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Sticky table header */
+.fixed-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #212529;
+    color: #fff;
+}
+
+/* Scrollbar styling */
+.table-wrapper::-webkit-scrollbar {
+    width: 6px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+    background-color: #888;
+    border-radius: 4px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb:hover {
+    background-color: #555;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 767.98px) {
+    body {
+        overflow: auto;
+    }
+
+    .sidebar {
+        min-height: auto;
+        width: 100%;
+    }
+
+    .flex-grow-1 {
+        overflow: auto;
+    }
+}
